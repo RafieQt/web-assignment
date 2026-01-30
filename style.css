@@ -1,0 +1,67 @@
+fieldset {
+  width: 500px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  background: #fafafa;
+}
+
+legend {
+  border: none;
+  font-weight: bold;
+  font-size: 20px;
+  color: #444;
+  padding: 0 8px;
+}
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+#search-input {
+  width: 320px;
+  padding: 6px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+button {
+  padding: 6px 14px;
+  cursor: pointer;
+  background: #f0f0f0;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #e0e0e0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid #ccc;
+}
+
+th {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+  font-weight: bold;
+  background: #f5f5f5;
+}
+
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
